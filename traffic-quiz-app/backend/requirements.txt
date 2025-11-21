@@ -1,0 +1,26 @@
+# FastAPI Core
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.18
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+
+# Database
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+alembic==1.14.0
+
+# Supabase
+supabase==2.10.0
+
+# AI & RAG (existing)
+google-generativeai==0.8.3
+qdrant-client==1.12.1
+
+# Data validation
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Utils
+pyyaml==6.0.2

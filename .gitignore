@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing and temporary scripts
+quick_test_perfect.py
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated data
+perfect_chunks.json
+
+# Node.js / Next.js (for the frontend)
+node_modules/
+.next/
+out/
+build/
+dist/
+.DS_Store
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# System
+Thumbs.db
